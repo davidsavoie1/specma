@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.2] - 2026-11-27
+
+- Update dev dependencies
+- Add reference to NSpect in README
+
+---
+
 ## [3.1.1] - 2026-02-05
 
 - Add `createSelection` to main API;

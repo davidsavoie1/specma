@@ -2,6 +2,10 @@
 
 _Simple, reusable and composable validation_
 
+## Consider NSpect!
+
+[NSpect](https://www.npmjs.com/package/nspect) is the successor to Specma and the recommended choice for new projects. If you already use Specma, you can migrate gradually using the [`nspect/specma` compatibility entry point](https://github.com/davidsavoie1/nspect/blob/main/docs/specma-compatibility.md).
+
 Specma is a Javascript library to validate any type of value against a **simple, reusable and composable spec**.
 
 - Collection specs defined with the exact **same shape as the value**!
